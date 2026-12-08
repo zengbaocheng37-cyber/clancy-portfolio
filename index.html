@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F3E3C3" />
+  <meta name="description" content="Clancy — MSc graduate in International Tourism and Event Management. Passionate about event planning, with skills in registration, guest services and on-site coordination." />
+  <title>Clancy — Hello, I‘m Clancy.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800;1,900&family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@1,700;1,900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=16" />
+</head>
+<body>
+  <!-- Custom cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"><span class="cursor-label"></span></div>
+
+  <!-- Header appears after scrolling past the hero -->
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#top" data-cursor="TOP">CLANCY<span class="brand-dot">.</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about" data-cursor="READ">About</a>
+      <a href="#work" data-cursor="VIEW">Work</a>
+      <a href="#contact" data-cursor="HI">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <h1 class="sr-only">Hello, I‘m Clancy.</h1>
+
+      <div class="hero-stage-wrap" id="stageWrap">
+        <div class="stage" id="stage">
+          <video
+            id="videoDefault"
+            class="stage-video is-active"
+            src="assets/videos/hero-default.mp4"
+            poster="assets/img/hero-poster.jpg"
+            muted
+            playsinline
+            autoplay
+            loop
+            preload="auto"
+            aria-hidden="true"
+          ></video>
+          <video
+            id="videoWave"
+            class="stage-video"
+            src="assets/videos/hero-wave.mp4"
+            poster="assets/img/hero-poster.jpg"
+            muted
+            playsinline
+            preload="metadata"
+            aria-hidden="true"
+          ></video>
+          <button
+            class="hit-area"
+            id="hitArea"
+            type="button"
+            aria-label="Click the character to say hello"
+            data-cursor="HI"
+          ></button>
+          <span class="hover-hint" aria-hidden="true">Say hello <span>↗</span></span>
+        </div>
+
+        <div class="scroll-cue" id="scrollCue" aria-hidden="true">
+          <span class="cue-line"></span>
+          <span class="cue-text">Scroll down</span>
+          <span class="cue-arrow">↓</span>
+        </div>
+      </div>
+
+      <div class="hero-meta" aria-hidden="true">
+        <span>— EVENT PLANNING &amp; TOURISM</span>
+        <span class="hero-meta-hint">CLICK THE GUY TO SAY HI</span>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <p class="kicker" data-reveal>— 01 / ABOUT</p>
+      <div class="about-grid">
+        <h2 class="display" data-reveal style="--i: 1">
+          I love event<br /><em class="hl">planning</em><br />&amp; tourism.
+        </h2>
+        <div class="about-copy" data-reveal style="--i: 2">
+          <p>
+            I’m Clancy, a recent MSc graduate in International Tourism and Event Management.
+            I love event planning — turning an idea into a clear, well-organised experience
+            for the people attending.
+          </p>
+          <p>
+            Through my studies and project work, I’ve built a foundation in event planning
+            and operations: participant registration, guest services, preparing event materials,
+            coordinating vendors and on-site logistics. I’m careful with records and enquiries,
+            and I enjoy the detail work that keeps an event running smoothly.
+          </p>
+          <p>
+            I’m fluent in Cantonese, Mandarin and English, and confident with Microsoft Office,
+            Excel and Canva. I’m detail-oriented and well-organised, and I’m looking for a role
+            where I can grow in event planning — from pre-event preparation to on-site delivery.
+          </p>
+          <ul class="tags" aria-label="Skills">
+            <li>Event Planning</li>
+            <li>Event Operations</li>
+            <li>Registration &amp; Guest Services</li>
+            <li>Vendor &amp; Logistics Coordination</li>
+            <li>Cantonese · Mandarin · English</li>
+            <li>MS Office · Excel · Canva</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section class="section work" id="work">
+      <p class="kicker" data-reveal>— 02 / SELECTED WORK</p>
+      <h2 class="display work-title" data-reveal style="--i: 1">Things I’ve made<span class="dot">.</span></h2>
+
+      <div class="work-list" id="workList">
+        <a class="work-item" href="#case-nextour" data-case="case-nextour" data-cursor="VIEW" data-reveal style="--i: 1">
+          <span class="work-num">01</span>
+          <span class="work-name">neXtour Expo 2026</span>
+          <span class="work-desc">— Event planning · Brand identity · Spatial design</span>
+          <span class="work-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="work-item" href="#case-sppa" data-case="case-sppa" data-cursor="VIEW" data-reveal style="--i: 2">
+          <span class="work-num">02</span>
+          <span class="work-name">SPPA 2026 White Christmas Street Fair</span>
+          <span class="work-desc">— House of Warmth &amp; Love · 2026</span>
+          <span class="work-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="work-item" href="#case-tlc" data-case="case-tlc" data-cursor="VIEW" data-reveal style="--i: 3">
+          <span class="work-num">03</span>
+          <span class="work-name">Best-in-Class Events Catalogue</span>
+          <span class="work-desc">— Total Loyalty Company · Team Lead · Consultancy · 2026</span>
+          <span class="work-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <p class="kicker" data-reveal>— 03 / CONTACT ME</p>
+      <h2 class="display contact-title" data-reveal style="--i: 1">Let’s talk<span class="dot">.</span></h2>
+      <p class="contact-note" data-reveal style="--i: 2">Got an idea? Or just want to get in touch.</p>
+      <a class="mail-link" href="mailto:zengbaocheng37@gmail.com" data-cursor="MAIL" data-reveal style="--i: 3">zengbaocheng37@gmail.com <span>↗</span></a>
+      <div class="contact-links" data-reveal style="--i: 4">
+        <a href="#top" data-cursor="TOP">Back to top ↑</a>
+        <span>© 2026 Clancy</span>
+      </div>
+    </section>
+  </main>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>HELLO, I‘M CLANCY. — EVENT PLANNING — TOURISM — </span>
+      <span>HELLO, I‘M CLANCY. — EVENT PLANNING — TOURISM — </span>
+      <span>HELLO, I‘M CLANCY. — EVENT PLANNING — TOURISM — </span>
+      <span>HELLO, I‘M CLANCY. — EVENT PLANNING — TOURISM — </span>
+    </div>
+  </div>
+
+  <!-- Case study: neXtour Expo 2026 -->
+  <div class="case-modal case-modal--nextour" id="case-nextour" role="dialog" aria-modal="true" aria-labelledby="caseTitle" hidden>
+    <div class="case-backdrop" data-close></div>
+    <div class="case-panel" role="document" id="casePanel">
+      <header class="case-top">
+        <img class="case-logo" src="assets/works/logo-01.webp" alt="neXtour Expo 2026 logo" />
+        <nav class="case-nav" aria-label="Case study sections">
+          <a href="#case-overview">Overview</a>
+          <a href="#case-logos">Logos</a>
+          <a href="#case-visuals">Visuals</a>
+          <a href="#case-agenda">Agenda</a>
+          <a href="#case-floorplan">Floor plan</a>
+          <a href="#case-finance">Financials</a>
+        </nav>
+        <button class="case-close" type="button" data-close aria-label="Close case study">Close <span>×</span></button>
+      </header>
+
+      <div class="case-body">
+        <div class="case-hero" id="case-overview">
+          <img class="case-cover" src="assets/works/nextour-cover.webp" alt="neXtour Expo 2026 proposal cover" loading="lazy" />
+          <div class="case-hero-copy">
+            <p class="case-kicker">CASE STUDY / 2026</p>
+            <h2 class="display case-title" id="caseTitle">neXtour Expo 2026</h2>
+            <p class="case-tagline">Event planning, brand identity and spatial design proposal.</p>
+          </div>
+        </div>
+
+        <div class="case-meta">
+          <div><span>Role</span><strong>Brand narrative · Event planning · Spatial design</strong></div>
+          <div><span>Place &amp; date</span><strong>Macao · 11–13 November 2026</strong></div>
+          <div><span>Deliverable</span><strong>59-page B2B convention &amp; exhibition proposal</strong></div>
+        </div>
+
+        <div class="case-story">
+          <h3>Project background</h3>
+          <p>
+            neXtour comes from “Next Tour”. The capital X stands for the infinite possibilities
+            of technology; Tour is the heart of the tourism industry. In Macao — a hub where East
+            meets West and the Greater Bay Area meets the world — neXtour is a youthful B2B platform
+            for a new generation of practitioners, founders, creators and investors.
+          </p>
+          <h3>Our approach</h3>
+          <p>
+            Instead of simply showing how advanced the technology is, the experience is designed
+            around being warmly welcomed, staying, meeting people and setting off again. The venue design
+            includes an illuminated X at the entrance, a plenary hall, a keynote stage, workshop
+            rooms and a lounge for informal conversations.
+          </p>
+        </div>
+
+        <!-- Logo portfolio: all seven identity applications -->
+        <section class="case-section" id="case-logos" aria-labelledby="logosTitle">
+          <div class="case-section-head">
+            <p class="case-section-index">01 — Visual identity</p>
+            <h3 class="case-section-title" id="logosTitle">Logo <em>portfolio</em></h3>
+            <p class="case-section-intro">
+              The neXtour X is built from intersecting light trails — a flexible system that moves
+              between full colour, outline, tonal and high-contrast applications. Click any mark
+              to see it larger.
+            </p>
+          </div>
+          <div class="logo-grid" id="logoGrid">
+            <button class="logo-card" type="button" data-lightbox data-src="assets/works/logo-01.webp" data-caption="01 — Primary / full colour on white" data-cursor="ZOOM">
+              <span class="logo-card-frame"><img src="assets/works/logo-01.webp" alt="neXtour primary full-colour logo on white" loading="lazy" /></span>
+              <span class="logo-card-label">01 <span>Primary · full colour</span></span>
+            </button>
+            <button class="logo-card" type="button" data-lightbox data-src="assets/works/logo-02.webp" data-caption="02 — Outline X / light application" data-cursor="ZOOM">
+              <span class="logo-card-frame"><img src="assets/works/logo-02.webp" alt="neXtour outline X logo on white" loading="lazy" /></span>
+              <span class="logo-card-label">02 <span>Outline · light</span></span>
+            </button>
+            <button class="logo-card logo-card--dark" type="button" data-lightbox data-src="assets/works/logo-03.webp" data-caption="03 — Tonal / low-key on black" data-cursor="ZOOM">
+              <span class="logo-card-frame"><img src="assets/works/logo-03.webp" alt="neXtour tonal logo on black" loading="lazy" /></span>
+              <span class="logo-card-label">03 <span>Tonal · low-key</span></span>
+            </button>
+            <button class="logo-card logo-card--dark" type="button" data-lightbox data-src="assets/works/logo-04.webp" data-caption="04 — Full colour on black" data-cursor="ZOOM">
+              <span class="logo-card-frame"><img src="assets/works/logo-04.webp" alt="neXtour full-colour logo on black" loading="lazy" /></span>
+              <span class="logo-card-label">04 <span>Full colour · dark</span></span>
+            </button>
+            <button class="logo-card" type="button" data-lightbox data-src="assets/works/logo-05.webp" data-caption="05 — Particle X / light trails" data-cursor="ZOOM">
+              <span class="logo-card-frame"><img src="assets/works/logo-05.webp" alt="neXtour particle X logo" loading="lazy" /></span>
+              <span class="logo-card-label">05 <span>Particle · light trails</span></span>
+            </button>
+            <button class="logo-card" type="button" data-lightbox data-src="assets/works/logo-06.webp" data-caption="06 — Line art / minimal outline" data-cursor="ZOOM">
+              <span class="logo-card-frame"><img src="assets/works/logo-06.webp" alt="neXtour minimal line-art logo" loading="lazy" /></span>
+              <span class="logo-card-label">06 <span>Line art · minimal</span></span>
+            </button>
+            <button class="logo-card" type="button" data-lightbox data-src="assets/works/logo-07.webp" data-caption="07 — High contrast / signature green" data-cursor="ZOOM">
+              <span class="logo-card-frame"><img src="assets/works/logo-07.webp" alt="neXtour logo on signature green" loading="lazy" /></span>
+              <span class="logo-card-label">07 <span>High contrast · green</span></span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Concept visual gallery: all thirteen images -->
+        <section class="case-section" id="case-visuals" aria-labelledby="visualsTitle">
+          <div class="case-section-head">
+            <p class="case-section-index">02 — Spatial design</p>
+            <h3 class="case-section-title" id="visualsTitle">Spatial design &amp; <em>visuals</em></h3>
+            <p class="case-section-intro">
+              Thirteen scenes map the visitor journey through neXtour 2026: the illuminated X that
+              greets you, the plenary and keynote stages, workshop rooms, exhibitor booths and the
+              networking lounge. Click any scene to enlarge it.
+            </p>
+          </div>
+          <div class="case-gallery" id="caseGallery">
+            <figure><button type="button" data-lightbox data-src="assets/works/visual-01.webp" data-caption="01 — Welcome &amp; registration in the ballroom foyer" data-cursor="ZOOM"><img src="assets/works/visual-01.webp" alt="Welcome and registration area with neXtour screen" loading="lazy" /></button><figcaption>01 — Welcome &amp; registration</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/visual-02.webp" data-caption="02 — Keynote moment on the main stage" data-cursor="ZOOM"><img src="assets/works/visual-02.webp" alt="Speaker giving a keynote on stage" loading="lazy" /></button><figcaption>02 — Keynote moment</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/visual-03.webp" data-caption="03 — Grand Ballroom plenary session" data-cursor="ZOOM"><img src="assets/works/visual-03.webp" alt="Grand Ballroom set for the plenary session" loading="lazy" /></button><figcaption>03 — Grand Ballroom plenary</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/visual-04.webp" data-caption="04 — Entrance X light installation" data-cursor="ZOOM"><img src="assets/works/visual-04.webp" alt="Illuminated X installation at the venue entrance" loading="lazy" /></button><figcaption>04 — Entrance X installation</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/visual-05.webp" data-caption="05 — Interactive digital wall" data-cursor="ZOOM"><img src="assets/works/visual-05.webp" alt="Interactive digital wall showing the event programme" loading="lazy" /></button><figcaption>05 — Interactive wall</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/visual-06.webp" data-caption="06 — Exhibition booths and networking zones" data-cursor="ZOOM"><img src="assets/works/visual-06.webp" alt="Exhibition floor with booths and visitors" loading="lazy" /></button><figcaption>06 — Exhibition floor</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/visual-07.webp" data-caption="07 — Networking lounge" data-cursor="ZOOM"><img src="assets/works/visual-07.webp" alt="Networking lounge with high tables" loading="lazy" /></button><figcaption>07 — Networking lounge</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/visual-08.webp" data-caption="08 — X installation with the Macao skyline" data-cursor="ZOOM"><img src="assets/works/visual-08.webp" alt="Illuminated X outdoors against the Macao skyline at dusk" loading="lazy" /></button><figcaption>08 — X installation &amp; skyline</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/visual-09.webp" data-caption="09 — Workshop / breakout room" data-cursor="ZOOM"><img src="assets/works/visual-09.webp" alt="Workshop room with illuminated X feature wall" loading="lazy" /></button><figcaption>09 — Workshop room</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/visual-10.webp" data-caption="10 — Ceiling light installation in the lounge" data-cursor="ZOOM"><img src="assets/works/visual-10.webp" alt="Illuminated X light installation on the lounge ceiling" loading="lazy" /></button><figcaption>10 — Ceiling light installation</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/visual-11.webp" data-caption="11 — Branded information counter" data-cursor="ZOOM"><img src="assets/works/visual-11.webp" alt="Branded neXtour information counter" loading="lazy" /></button><figcaption>11 — Info counter</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/visual-12.webp" data-caption="12 — Evening reception around the X" data-cursor="ZOOM"><img src="assets/works/visual-12.webp" alt="Evening reception with guests around the illuminated X" loading="lazy" /></button><figcaption>12 — Evening reception</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/visual-13.webp" data-caption="13 — Expo lounge and relaxed seating" data-cursor="ZOOM"><img src="assets/works/visual-13.webp" alt="Expo lounge with relaxed seating beside the booths" loading="lazy" /></button><figcaption>13 — Expo lounge</figcaption></figure>
+          </div>
+        </section>
+
+        <!-- Detailed agenda: three-day programme -->
+        <section class="case-section" id="case-agenda" aria-labelledby="agendaTitle">
+          <div class="case-section-head">
+            <p class="case-section-index">03 — Programme</p>
+            <h3 class="case-section-title" id="agendaTitle">Detailed <em>agenda</em></h3>
+            <p class="case-section-intro">
+              The detailed agenda from Appendices A and B of the proposal. Switch between days to
+              follow the full programme — from registration and the opening light moment to
+              hosted buyer meetings, workshops and the closing statement.
+            </p>
+          </div>
+
+          <div class="day-overview">
+            <div><strong>Day 01</strong><span>Opening Convention Day · Grand Ballroom I + II–IV</span><p>Opening ceremony, keynote speeches, plenary sessions, industry consensus, networking cocktail reception.</p></div>
+            <div><strong>Day 02</strong><span>Exhibition &amp; Business Matching · Salão do Teatro + II–IV</span><p>Exhibition, hosted buyer meetings, curated tours, workshop and the neXtour Night gala dinner.</p></div>
+            <div><strong>Day 03</strong><span>Future Agenda &amp; Closing · Grand Ballroom I + II–IV</span><p>Outcome sharing, Macau statement, closing ceremony, farewell lunch and brand experience.</p></div>
+          </div>
+
+          <div class="tabbed" data-tabgroup="agenda">
+            <div class="case-tabs" role="tablist" aria-label="Agenda day">
+              <button class="case-tab is-active" type="button" role="tab" aria-selected="true" data-tab="day1">Day 01 <span>Opening</span></button>
+              <button class="case-tab" type="button" role="tab" aria-selected="false" data-tab="day2">Day 02 <span>Exhibition</span></button>
+              <button class="case-tab" type="button" role="tab" aria-selected="false" data-tab="day3">Day 03 <span>Closing</span></button>
+            </div>
+
+            <div class="tab-panel" data-panel="day1" role="tabpanel">
+              <ol class="agenda-list">
+                <li><span class="agenda-time">08:30–09:00</span><span class="agenda-item">Registration &amp; Delegate Arrival</span><span class="agenda-venue">Pre-function Area</span></li>
+                <li><span class="agenda-time">09:00–09:15</span><span class="agenda-item">Opening Ceremony — “The Next Journey Begins”</span><span class="agenda-venue">Grand Ballroom I</span></li>
+                <li><span class="agenda-time">09:15–09:30</span><span class="agenda-item">Welcome Remarks</span><span class="agenda-venue">Grand Ballroom I</span></li>
+                <li><span class="agenda-time">09:30–09:50</span><span class="agenda-item">Keynote — The Next, More Wonderful Journey for the Next Generation</span><span class="agenda-venue">Grand Ballroom I</span></li>
+                <li><span class="agenda-time">09:50–10:20</span><span class="agenda-item">Plenary 1 — The neXt Chapter of Asian Tourism: Powered by Gen Z, Built on Tech</span><span class="agenda-venue">Grand Ballroom I</span></li>
+                <li><span class="agenda-time">10:20–10:40</span><span class="agenda-item">Refreshment Break</span><span class="agenda-venue">Pre-function Area</span></li>
+                <li><span class="agenda-time">10:40–11:25</span><span class="agenda-item">Plenary 2 — AI, Personalization and the New Travel Consumer</span><span class="agenda-venue">Grand Ballroom I</span></li>
+                <li><span class="agenda-time">11:25–12:10</span><span class="agenda-item">Panel 1 — Integrated Resorts as Next-Generation Destination Platforms</span><span class="agenda-venue">Grand Ballroom I</span></li>
+                <li><span class="agenda-time">12:10–12:30</span><span class="agenda-item">Morning Wrap-up &amp; Exhibition Preview</span><span class="agenda-venue">Grand Ballroom I</span></li>
+                <li><span class="agenda-time">12:30–13:30</span><span class="agenda-item">Lunch Break</span><span class="agenda-venue">Grand Ballroom II+III+IV</span></li>
+                <li><span class="agenda-time">13:35–14:30</span><span class="agenda-item">Afternoon Keynote — Designing Beautiful Travel Experiences</span><span class="agenda-venue">Grand Ballroom I</span></li>
+                <li><span class="agenda-time">14:30–14:50</span><span class="agenda-item">Plenary — Destination Storytelling &amp; Creator Economy</span><span class="agenda-venue">Grand Ballroom I</span></li>
+                <li><span class="agenda-time">14:50–15:15</span><span class="agenda-item">Break &amp; Guided Networking — “Next Contact Wall”</span><span class="agenda-venue">Pre-function Area</span></li>
+                <li><span class="agenda-time">15:15–16:00</span><span class="agenda-item">Panel 2 — Smart Resorts, Data and Sustainable Hospitality</span><span class="agenda-venue">Grand Ballroom I</span></li>
+                <li><span class="agenda-time">16:00–16:40</span><span class="agenda-item">Panel 3 — Low-Altitude Tourism and New Experience Routes</span><span class="agenda-venue">Grand Ballroom I</span></li>
+                <li><span class="agenda-time">16:40–17:00</span><span class="agenda-item">Special Activity — Future of Travel Lightning Round &amp; Day 1 Closing</span><span class="agenda-venue">Grand Ballroom I</span></li>
+                <li><span class="agenda-time">17:00–18:30</span><span class="agenda-item">Hotel Check-in / Rest / VIP Meetings</span><span class="agenda-venue">Hotel Lobby / Salon III–IV</span></li>
+                <li><span class="agenda-time">19:00–21:00</span><span class="agenda-item">Networking Cocktail Reception</span><span class="agenda-venue">Grand Ballroom II</span></li>
+              </ol>
+            </div>
+
+            <div class="tab-panel" data-panel="day2" role="tabpanel" hidden>
+              <ol class="agenda-list">
+                <li><span class="agenda-time">08:00–08:30</span><span class="agenda-item">Exhibitor Final Check / Badge Counter Open</span><span class="agenda-venue">Salão do Teatro</span></li>
+                <li><span class="agenda-time">08:30–08:45</span><span class="agenda-item">Exhibition Opening Walk-in</span><span class="agenda-venue">Salão do Teatro</span></li>
+                <li><span class="agenda-time">08:45–09:00</span><span class="agenda-item">Ribbon-free Opening — X Light Moment</span><span class="agenda-venue">Salão do Teatro</span></li>
+                <li><span class="agenda-time">09:00–10:00</span><span class="agenda-item">Curated Exhibition Tour 1 — Travel Ideas Route</span><span class="agenda-venue">Salão do Teatro</span></li>
+                <li><span class="agenda-time">10:00–10:45</span><span class="agenda-item">Showcase Stage — 5 × 7-min Innovation Pitches</span><span class="agenda-venue">Mini Showcase Stage</span></li>
+                <li><span class="agenda-time">10:45–11:15</span><span class="agenda-item">Networking Break</span><span class="agenda-venue">Pre-function Area</span></li>
+                <li><span class="agenda-time">11:15–12:15</span><span class="agenda-item">Hosted Buyer Meetings, Round 1</span><span class="agenda-venue">Salão do Teatro / Salon III–IV</span></li>
+                <li><span class="agenda-time">12:15–12:30</span><span class="agenda-item">Transition to Lunch</span><span class="agenda-venue">—</span></li>
+                <li><span class="agenda-time">12:30–13:30</span><span class="agenda-item">Networking Lunch — themed tables</span><span class="agenda-venue">Grand Ballroom II+III+IV</span></li>
+                <li><span class="agenda-time">13:30–14:15</span><span class="agenda-item">Curated Exhibition Tour 2 — Resort Innovation Route</span><span class="agenda-venue">Salão do Teatro</span></li>
+                <li><span class="agenda-time">14:15–15:00</span><span class="agenda-item">Free Exhibition Walkthrough</span><span class="agenda-venue">Salão do Teatro</span></li>
+                <li><span class="agenda-time">15:00–15:30</span><span class="agenda-item">Coffee Break / Media Interviews</span><span class="agenda-venue">Pre-function Area</span></li>
+                <li><span class="agenda-time">15:30–16:30</span><span class="agenda-item">Hosted Buyer Meetings</span><span class="agenda-venue">Salão do Teatro / Salon III–IV</span></li>
+                <li><span class="agenda-time">16:30–17:15</span><span class="agenda-item">Workshop — NextGen Tourism Lab: Co-create a Better Journey</span><span class="agenda-venue">Salão do Teatro</span></li>
+                <li><span class="agenda-time">17:15–17:30</span><span class="agenda-item">Special Activity — Crack the Gen Z Travel Code</span><span class="agenda-venue">Salão do Teatro</span></li>
+                <li><span class="agenda-time">17:30–19:00</span><span class="agenda-item">Break / Gala Preparation</span><span class="agenda-venue">Guest rooms</span></li>
+                <li><span class="agenda-time">19:30–21:30</span><span class="agenda-item">Gala Dinner — The neXtour Night</span><span class="agenda-venue">Grand Ballroom II+III+IV</span></li>
+              </ol>
+            </div>
+
+            <div class="tab-panel" data-panel="day3" role="tabpanel" hidden>
+              <ol class="agenda-list">
+                <li><span class="agenda-time">08:00–08:30</span><span class="agenda-item">Arrival Coffee / Luggage Support</span><span class="agenda-venue">Pre-function Area</span></li>
+                <li><span class="agenda-time">08:30–09:10</span><span class="agenda-item">Morning Keynote — What Makes the Next Journey More Wonderful?</span><span class="agenda-venue">Grand Ballroom I</span></li>
+                <li><span class="agenda-time">09:10–09:55</span><span class="agenda-item">Panel — Investment and Growth Opportunities in Asian Tourism</span><span class="agenda-venue">Grand Ballroom I</span></li>
+                <li><span class="agenda-time">09:55–10:20</span><span class="agenda-item">Break / Check-out Reminder</span><span class="agenda-venue">Pre-function Area</span></li>
+                <li><span class="agenda-time">10:20–11:05</span><span class="agenda-item">Convention Lab Report-back</span><span class="agenda-venue">Grand Ballroom I</span></li>
+                <li><span class="agenda-time">11:05–11:45</span><span class="agenda-item">Closing Plenary — Macau as a Next-Generation Tourism Hub</span><span class="agenda-venue">Grand Ballroom I</span></li>
+                <li><span class="agenda-time">11:45–12:15</span><span class="agenda-item">neXtour Macau Statement 2026</span><span class="agenda-venue">Grand Ballroom I</span></li>
+                <li><span class="agenda-time">12:15–12:30</span><span class="agenda-item">Closing Ceremony &amp; Group Photo</span><span class="agenda-venue">Grand Ballroom I</span></li>
+                <li><span class="agenda-time">12:30–14:00</span><span class="agenda-item">Farewell Lunch</span><span class="agenda-venue">Grand Ballroom II+III+IV</span></li>
+                <li><span class="agenda-time">14:00–15:30</span><span class="agenda-item">Special Activity — Capture Your X Moment</span><span class="agenda-venue">Grand Ballroom I</span></li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <!-- Floor plan: developed from the Grand Hyatt plan -->
+        <section class="case-section" id="case-floorplan" aria-labelledby="floorplanTitle">
+          <div class="case-section-head">
+            <p class="case-section-index">04 — Spatial planning</p>
+            <h3 class="case-section-title" id="floorplanTitle">Floor <em>plan</em></h3>
+            <p class="case-section-intro">
+              The whole spatial concept was developed from the Level 2 floor plan supplied by Grand
+              Hyatt Macau. The hotel plan defined the ballrooms, pre-function area and Salão do
+              Teatro; we mapped the three-day programme onto those spaces and customised the
+              exhibition layout inside them. Click any drawing to enlarge it.
+            </p>
+          </div>
+
+          <div class="floorplan-grid">
+            <figure>
+              <button type="button" data-lightbox data-src="assets/works/floorplan-hyatt.webp" data-caption="01 — Grand Hyatt Macau, Level 2 official floor plan" data-cursor="ZOOM">
+                <img src="assets/works/floorplan-hyatt.webp" alt="Grand Hyatt Macau Level 2 floor plan showing Grand Ballrooms I-IV, Salão do Teatro and the pre-function area" loading="lazy" />
+              </button>
+              <figcaption><strong>01 — Original floor plan</strong> Grand Hyatt Macau · Level 2 floor plan</figcaption>
+            </figure>
+            <figure>
+              <button type="button" data-lightbox data-src="assets/works/floorplan-exhibition.webp" data-caption="02 — Customised exhibition layout in Salão do Teatro" data-cursor="ZOOM">
+                <img src="assets/works/floorplan-exhibition.webp" alt="Customised exhibition layout with premium booths, standard booths, workshop area and stage" loading="lazy" />
+              </button>
+              <figcaption><strong>02 — Customised exhibition layout</strong> Salão do Teatro · customised exhibition layout</figcaption>
+            </figure>
+          </div>
+
+          <div class="floorplan-capacity">
+            <figure>
+              <button type="button" data-lightbox data-src="assets/works/capacity-charts.webp" data-caption="03 — Grand Hyatt capacity charts used to verify the room layouts" data-cursor="ZOOM">
+                <img src="assets/works/capacity-charts.webp" alt="Grand Hyatt capacity charts listing room dimensions and seating layouts" loading="lazy" />
+              </button>
+              <figcaption><strong>03 — Capacity check</strong> Grand Hyatt room dimensions and layout options</figcaption>
+            </figure>
+          </div>
+
+          <div class="table-scroll">
+            <table class="data-table venue-table">
+              <thead><tr><th>Space</th><th>Area</th><th>Role in neXtour 2026</th></tr></thead>
+              <tbody>
+                <tr><td>Grand Ballroom I</td><td>597 m²</td><td>Opening ceremony, keynotes, plenary sessions and closing programme</td></tr>
+                <tr><td>Grand Ballroom II+III+IV</td><td>1,251 m²</td><td>Buffet lunches, cocktail reception and the neXtour Night gala dinner</td></tr>
+                <tr><td>Ballroom II</td><td>604 m²</td><td>Standalone networking cocktail reception</td></tr>
+                <tr><td>Pre-function Area</td><td>—</td><td>Registration, tea break, light social, media interviews and crowd buffer</td></tr>
+                <tr><td>Salon I–IV</td><td>—</td><td>VIP lounges, buyer negotiation rooms and closed-door roundtables</td></tr>
+                <tr><td>Salão do Teatro</td><td>774 m²</td><td>Exhibition floor — 7 premium and 29 standard booths, workshop area and mini showcase stage</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="finance-note">
+            Inside Salão do Teatro, the customised plan allocates 126 m² to premium booths, 261 m²
+            to standard booths, 21 m² to the workshop area and 66 m² to the stage and audience space
+            — a 61.24% space utilisation rate. Aisles are kept at 1.5 m and 2.5 m to separate walking routes, interaction areas and
+            meeting areas.
+          </p>
+        </section>
+
+        <!-- Financial statement & budget -->
+        <section class="case-section" id="case-finance" aria-labelledby="financeTitle">
+          <div class="case-section-head">
+            <p class="case-section-index">05 — Financial statement &amp; budget</p>
+            <h3 class="case-section-title" id="financeTitle">Financial <em>plan</em></h3>
+            <p class="case-section-intro">
+              The proposal models revenue, expenditure and five funding/attendance scenarios. All
+              figures are in HKD (hotel packages are quoted in MOP/HKD). Switch tabs for the budget
+              summary, the full scenario matrix and the pricing assumptions behind the model.
+            </p>
+          </div>
+
+          <div class="tabbed" data-tabgroup="finance">
+            <div class="case-tabs" role="tablist" aria-label="Financial view">
+              <button class="case-tab is-active" type="button" role="tab" aria-selected="true" data-tab="summary">Budget summary</button>
+              <button class="case-tab" type="button" role="tab" aria-selected="false" data-tab="scenarios">Scenario analysis</button>
+              <button class="case-tab" type="button" role="tab" aria-selected="false" data-tab="assumptions">Pricing basis</button>
+            </div>
+
+            <div class="tab-panel" data-panel="summary" role="tabpanel">
+              <div class="finance-cards">
+                <div class="finance-card"><span>S1 · BEST CASE</span><strong>HKD 235,791</strong><p>Expected profit · 6.81% margin</p><small>Revenue 3,460,580 · Expenditure 3,224,789</small></div>
+                <div class="finance-card"><span>S2 · OPTIMISTIC</span><strong>HKD 140,241</strong><p>Expected profit · 4.35% margin</p><small>Moderate decline in attendance and funding still remains profitable</small></div>
+                <div class="finance-card"><span>S3 · BASE CASE</span><strong>Break-even</strong><p>Revenue = expenditure = HKD 2,989,220</p><small>Requires about HKD 820,129 in government funding to break even</small></div>
+              </div>
+              <p class="finance-note">
+                Revenue streams: delegate registration, exhibitor packages, sponsorship, government
+                funding and Integrated Resort strategic support. Expenditure is covered by venue and
+                hotel packages, exhibition build, insurance, staffing, marketing and a 10% contingency
+                fund. Profitability is sensitive to external funding and attendance, so large
+                non-refundable costs are tied to confirmed revenue.
+              </p>
+            </div>
+
+            <div class="tab-panel" data-panel="scenarios" role="tabpanel" hidden>
+              <div class="table-scroll">
+                <table class="data-table">
+                  <thead><tr><th>Case</th><th>Regular attendees</th><th>Govt funding</th><th>IR support</th><th>Outcome</th></tr></thead>
+                  <tbody>
+                    <tr><td>S1 · Best</td><td>470</td><td>HKD 1,000,000</td><td>HKD 200,000</td><td class="positive">+235,791 profit</td></tr>
+                    <tr><td>S2 · Optimistic</td><td>440</td><td>HKD 900,000</td><td>HKD 150,000</td><td class="positive">+140,241 profit</td></tr>
+                    <tr><td>S3 · Base</td><td>400</td><td>≈ HKD 820,129</td><td>HKD 100,000</td><td>0 · break-even</td></tr>
+                    <tr><td>S4 · Stress</td><td>330</td><td>HKD 400,000</td><td>HKD 50,000</td><td class="negative">−488,614 loss</td></tr>
+                    <tr><td>S5 · Worst</td><td>270</td><td>HKD 0</td><td>HKD 0</td><td class="negative">−954,371 loss</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="finance-note">
+                Three variables drive the model: regular-ticket attendance, government funding and
+                Integrated Resort strategic support. The event stays financially feasible, but if
+                attendance drops below 400 or government funding falls below roughly HKD 820,129, it
+                moves into loss.
+              </p>
+            </div>
+
+            <div class="tab-panel" data-panel="assumptions" role="tabpanel" hidden>
+              <div class="table-scroll">
+                <table class="data-table">
+                  <thead><tr><th>Item</th><th>Value</th><th>Basis</th></tr></thead>
+                  <tbody>
+                    <tr><td>Standard forum pass</td><td>HKD 888</td><td>Benchmarked against BEYOND Expo public pricing</td></tr>
+                    <tr><td>VIP business comfort package</td><td>HKD 7,000</td><td>Includes matchmaking, two hotel nights and transfers</td></tr>
+                    <tr><td>Premium booth (7 units)</td><td>HKD 45,000 / booth</td><td>Higher visibility package</td></tr>
+                    <tr><td>Standard booth (29 units)</td><td>HKD 6,000 / booth</td><td>Organiser cost HKD 2,650 per unit</td></tr>
+                    <tr><td>Cocktail reception add-on</td><td>HKD 650 / person</td><td>Cost HKD 550 + 10% service charge</td></tr>
+                    <tr><td>Gala Dinner add-on</td><td>HKD 1,800 / person</td><td>Dynamic cost HKD 1,650</td></tr>
+                    <tr><td>Hotel room add-on</td><td>HKD 1,500 / person</td><td>Cost HKD 1,300 per person</td></tr>
+                    <tr><td>Full-day meeting package</td><td>HKD 850 + 10%</td><td>Grand Hyatt Macau contract; half-day HKD 650 + 10%</td></tr>
+                    <tr><td>Sponsorship revenue</td><td>HKD 420,000</td><td>Title, Platinum, Gold, Silver and single items</td></tr>
+                    <tr><td>Government support target</td><td>HKD 1,000,000</td><td>Macao MICE incentive scheme; subject to approval</td></tr>
+                    <tr><td>IR strategic support target</td><td>HKD 200,000</td><td>Non-gaming tourism funding from integrated resorts</td></tr>
+                    <tr><td>Insurance subtotal</td><td>MOP 91,000</td><td>Nine-day cover including setup and teardown</td></tr>
+                    <tr><td>Marketing budget</td><td>HKD 50,000</td><td>Fixed internal budget including all sub-items</td></tr>
+                    <tr><td>Contingency fund</td><td>10%</td><td>Reserve calculated on total expenditure</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <a class="case-cta" id="case-proposal" href="assets/works/neXtour_Expo_2026_Event_Proposal.pdf" target="_blank" rel="noopener" data-cursor="PDF">
+          View the full proposal <span>PDF · 30 MB ↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Case study: SPPA 2026 White Christmas Street Fair -->
+  <div class="case-modal case-modal--sppa" id="case-sppa" role="dialog" aria-modal="true" aria-labelledby="sppaTitle" hidden>
+    <div class="case-backdrop" data-close></div>
+    <div class="case-panel" role="document">
+      <header class="case-top">
+        <img class="case-logo case-logo--client" src="assets/works/sppa/sppa-logo.webp" alt="Swire Properties" />
+        <nav class="case-nav" aria-label="Case study sections">
+          <a href="#sppa-overview">Overview</a>
+          <a href="#sppa-concept">Concept</a>
+          <a href="#sppa-facade">Facade</a>
+          <a href="#sppa-venue">Venue</a>
+          <a href="#sppa-benchmarks">Benchmarks</a>
+          <a href="#sppa-initiatives">Initiatives</a>
+        </nav>
+        <button class="case-close" type="button" data-close aria-label="Close case study">Close <span>×</span></button>
+      </header>
+
+      <div class="case-body">
+        <div class="case-hero" id="sppa-overview">
+          <img class="case-cover" src="assets/works/sppa/sppa-cover.webp" alt="Gather Around — House of Warmth & Love proposal cover" loading="lazy" />
+          <div class="case-hero-copy">
+            <p class="case-kicker">CASE STUDY / 2026</p>
+            <h2 class="display case-title" id="sppaTitle">SPPA 2026</h2>
+            <p class="case-tagline">White Christmas Street Fair 2026 — House of Warmth &amp; Love</p>
+          </div>
+        </div>
+
+        <div class="case-meta">
+          <div><span>Client</span><strong>Swire Properties Placemaking Academy</strong></div>
+          <div><span>Role</span><strong>Core concept · Storytelling · Experiential direction</strong></div>
+          <div><span>Deliverable</span><strong>14-page proposal deck</strong></div>
+        </div>
+
+        <div class="case-story">
+          <h3>Project background</h3>
+          <p>
+            Every Christmas, we invite family and friends into our warm homes for food, music and
+            laughter. After the Wang Fuk Court fire, that simple peace of a lit window and an open
+            door felt more precious than ever. This proposal brings the “house” into the street fair:
+            one big home filled with warmth and love, where everyone can gather.
+          </p>
+          <h3>Our approach</h3>
+          <p>
+            The narrative is built on three pillars — Gather Around, House of Warmth and &amp; Love —
+            and four audience groups: local families, new Hongkongers, seniors and neighbours, and
+            soulful dwellers. That story is then translated into a welcoming facade, living-room
+            corners, communal tables, a tram stage and a fireside lounge.
+          </p>
+        </div>
+
+        <section class="case-section" id="sppa-concept" aria-labelledby="sppaConceptTitle">
+          <div class="case-section-head">
+            <p class="case-section-index">01 — Concept &amp; audience</p>
+            <h3 class="case-section-title" id="sppaConceptTitle">Concept &amp; <em>audience</em></h3>
+            <p class="case-section-intro">
+              Three pillars define the concept, while four audience
+              segments define who the fair is for. The mood board fixes the palette: cinnamon,
+              deep fir green, cream, dark terracotta and warm amber light.
+            </p>
+          </div>
+
+          <div class="sppa-pillars">
+            <article>
+              <span>01 / PILLAR</span>
+              <h4>Gather Around</h4>
+              <p>People come together — not just in one place, but as one family. Rebuilding belonging, turning strangers into neighbours and healing hearts through shared warmth.</p>
+            </article>
+            <article>
+              <span>02 / PILLAR</span>
+              <h4>House of Warmth</h4>
+              <p>House elements move into the market: living-room corners, cozy sofas, fireplaces, backyard settings and glowing star lights.</p>
+            </article>
+            <article>
+              <span>03 / PILLAR</span>
+              <h4>&amp; Love</h4>
+              <p>Creating a calm, reflective space where visitors feel welcome and can make new connections.</p>
+            </article>
+          </div>
+
+          <div class="sppa-audience">
+            <article><span>01</span><div><h4>Local families</h4><p>Young parents wanting their children to experience genuine festive warmth amid Hong Kong’s fast-paced life.</p></div></article>
+            <article><span>02</span><div><h4>New Hongkongers</h4><p>Urban professionals aged 30–45 longing for a sense of belonging and the feeling of “coming home”.</p></div></article>
+            <article><span>03</span><div><h4>Seniors &amp; neighbours</h4><p>People living alone who need to be seen and embraced during the holiday season.</p></div></article>
+            <article><span>04</span><div><h4>Emotion-focused visitors</h4><p>Those who value emotional connections and believe that “life can be more beautiful”.</p></div></article>
+          </div>
+
+          <div class="case-gallery">
+            <figure><button type="button" data-lightbox data-src="assets/works/sppa/concept-01.webp" data-caption="01 — A lit window in the snow: the emotional starting point" data-cursor="ZOOM"><img src="assets/works/sppa/concept-01.webp" alt="Warm cottage glowing in a snowy landscape" loading="lazy" /></button><figcaption>01 — A lit window in the snow</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/sppa/concept-02.webp" data-caption="02 — Christmas tree by the window, the warmth of home" data-cursor="ZOOM"><img src="assets/works/sppa/concept-02.webp" alt="Christmas tree beside a sunlit window in a cozy room" loading="lazy" /></button><figcaption>02 — Christmas tree by the window</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/sppa/concept-03.webp" data-caption="03 — The street as a shared living room" data-cursor="ZOOM"><img src="assets/works/sppa/concept-03.webp" alt="Arched street scene with people gathering at Christmas" loading="lazy" /></button><figcaption>03 — The street as living room</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/sppa/concept-04.webp" data-caption="04 — Community celebration at the fair" data-cursor="ZOOM"><img src="assets/works/sppa/concept-04.webp" alt="Crowd celebrating together under Christmas lights" loading="lazy" /></button><figcaption>04 — Community celebration</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/sppa/moodboard.webp" data-caption="05 — Mood board: cinnamon, fir green, cream, terracotta and warm light" data-cursor="ZOOM"><img src="assets/works/sppa/moodboard.webp" alt="Mood board with colours and images of cozy Christmas food and interiors" loading="lazy" /></button><figcaption>05 — Mood board</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="case-section" id="sppa-facade" aria-labelledby="sppaFacadeTitle">
+          <div class="case-section-head">
+            <p class="case-section-index">02 — Facade design</p>
+            <h3 class="case-section-title" id="sppaFacadeTitle">Facade <em>design</em></h3>
+            <p class="case-section-intro">
+              The entrance is designed as a calm and welcoming point in the middle of the city. By re-creating
+              familiar scenes of home, it gives every visitor the feeling of returning home as they
+              step into the market. Three concept directions explore that entrance moment.
+            </p>
+          </div>
+          <div class="case-gallery">
+            <figure><button type="button" data-lightbox data-src="assets/works/sppa/facade-01.webp" data-caption="01 — Festive entrance with a glowing home facade" data-cursor="ZOOM"><img src="assets/works/sppa/facade-01.webp" alt="Crowd entering a glowing Christmas house facade" loading="lazy" /></button><figcaption>01 — Arrival at the house</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/sppa/facade-02.webp" data-caption="02 — Wooden house entrance, warm interior visible" data-cursor="ZOOM"><img src="assets/works/sppa/facade-02.webp" alt="Wooden Christmas house entrance with warm interior" loading="lazy" /></button><figcaption>02 — The wooden doorway</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/sppa/facade-03.webp" data-caption="03 — Reception hall inside the house" data-cursor="ZOOM"><img src="assets/works/sppa/facade-03.webp" alt="Warm reception hall with wooden house styling" loading="lazy" /></button><figcaption>03 — Inside the house</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="case-section" id="sppa-venue" aria-labelledby="sppaVenueTitle">
+          <div class="case-section-head">
+            <p class="case-section-index">03 — Venue design</p>
+            <h3 class="case-section-title" id="sppaVenueTitle">Venue <em>design</em></h3>
+            <p class="case-section-intro">
+              Detailed boards translate the theme into photo points, lit canopies, market facades and
+              food stalls. Two signature zones carry the experience: a vintage green tram stage and a
+              fireside lounge. Click any board to read the details at full size.
+            </p>
+          </div>
+          <div class="case-gallery">
+            <figure><button type="button" data-lightbox data-src="assets/works/sppa/venue-01.webp" data-caption="01 — Christmas Fair photo point and main entrance" data-cursor="ZOOM"><img src="assets/works/sppa/venue-01.webp" alt="Venue design board for the Christmas Fair photo point and entrance" loading="lazy" /></button><figcaption>01 — Photo point &amp; entrance</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/sppa/venue-02.webp" data-caption="02 — Facade decoration for the market houses" data-cursor="ZOOM"><img src="assets/works/sppa/venue-02.webp" alt="Venue design board showing decorated market facades" loading="lazy" /></button><figcaption>02 — Facade decoration</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/sppa/venue-03.webp" data-caption="03 — Lighting canopy over the market street" data-cursor="ZOOM"><img src="assets/works/sppa/venue-03.webp" alt="Venue design board for the illuminated canopy" loading="lazy" /></button><figcaption>03 — Lighting canopy</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/sppa/venue-04.webp" data-caption="04 — Market stalls and midnight-snack zone" data-cursor="ZOOM"><img src="assets/works/sppa/venue-04.webp" alt="Venue design board for market stalls and food area" loading="lazy" /></button><figcaption>04 — Stalls &amp; snacks</figcaption></figure>
+          </div>
+
+          <div class="sppa-feature">
+            <article>
+              <button type="button" data-lightbox data-src="assets/works/sppa/stage.webp" data-caption="Vintage Green Tram Stage — a local nostalgic landmark" data-cursor="ZOOM"><img src="assets/works/sppa/stage.webp" alt="Vintage green tram converted into a Christmas mini stage" loading="lazy" /></button>
+              <div><span>SIGNATURE ZONE 01</span><h4>Vintage Green Tram Stage</h4><p>A familiar Hong Kong tram becomes a live-performance stage at the centre of the Cantonese lyric music light tunnel, giving local nostalgia a prominent place in the fair.</p></div>
+            </article>
+            <article>
+              <button type="button" data-lightbox data-src="assets/works/sppa/firepit.webp" data-caption="Fire Pit Lounge — a hearth in the middle of the market" data-cursor="ZOOM"><img src="assets/works/sppa/firepit.webp" alt="Fire pit lounge with warm lighting and gathering seats" loading="lazy" /></button>
+              <div><span>SIGNATURE ZONE 02</span><h4>Fire Pit Lounge</h4><p>A central fireplace area with seating where visitors can sit, talk and warm up, supported by photo points and soft amber lighting.</p></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="case-section" id="sppa-benchmarks" aria-labelledby="sppaBenchmarkTitle">
+          <div class="case-section-head">
+            <p class="case-section-index">04 — Benchmarks &amp; five senses</p>
+            <h3 class="case-section-title" id="sppaBenchmarkTitle">Benchmarks &amp; <em>five senses</em></h3>
+            <p class="case-section-intro">
+              Basel Weihnacht, one of Europe’s best Christmas markets, provided the blueprint for
+              “bringing the feeling of home to the market”: 150 wooden houses, glowing lights and shared food turn
+              strangers into neighbours. Rather than copying European huts, we localised the thinking
+              through five senses and Hong Kong cultural cues.
+            </p>
+          </div>
+          <div class="case-gallery">
+            <figure><button type="button" data-lightbox data-src="assets/works/sppa/benchmark-01.webp" data-caption="01 — Basel Weihnacht, Barfüsserplatz and Münsterplatz" data-cursor="ZOOM"><img src="assets/works/sppa/benchmark-01.webp" alt="Map of Basel Christmas market locations" loading="lazy" /></button><figcaption>01 — Basel market map</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/sppa/benchmark-02.webp" data-caption="02 — Münsterplatz, the Fairy Tale Forest" data-cursor="ZOOM"><img src="assets/works/sppa/benchmark-02.webp" alt="Basel Christmas market at dusk with illuminated huts" loading="lazy" /></button><figcaption>02 — Münsterplatz</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/sppa/benchmark-03.webp" data-caption="03 — Barfüsserplatz, the bustling market area" data-cursor="ZOOM"><img src="assets/works/sppa/benchmark-03.webp" alt="Busy Basel Christmas market with wooden huts" loading="lazy" /></button><figcaption>03 — Barfüsserplatz</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/sppa/benchmark-04.webp" data-caption="04 — Fireplace as an emotional anchor" data-cursor="ZOOM"><img src="assets/works/sppa/benchmark-04.webp" alt="Visitors writing by a warm fireplace" loading="lazy" /></button><figcaption>04 — By the fireside</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/sppa/benchmark-05.webp" data-caption="05 — Wooden huts and handcrafted goods" data-cursor="ZOOM"><img src="assets/works/sppa/benchmark-05.webp" alt="Wooden Christmas market huts and decorations" loading="lazy" /></button><figcaption>05 — Wooden huts</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/sppa/benchmark-06.webp" data-caption="06 — Basel’s limited-edition ceramic mug" data-cursor="ZOOM"><img src="assets/works/sppa/benchmark-06.webp" alt="Hand holding a Basel Christmas market ceramic mug" loading="lazy" /></button><figcaption>06 — The ceramic mug</figcaption></figure>
+          </div>
+
+          <ol class="sppa-senses">
+            <li><span>01 / VISUAL</span><strong>Lighting</strong><p>Soft lighting and a layered, staggered arrangement of uniform wooden houses create the first impression.</p></li>
+            <li><span>02 / OLFACTORY</span><strong>Food aroma</strong><p>The smell of mulled wine and hot food creates a welcoming atmosphere.</p></li>
+            <li><span>03 / AUDITORY</span><strong>Music &amp; sound</strong><p>Church bells and music create a festive atmosphere across the market.</p></li>
+            <li><span>04 / TACTILE</span><strong>Hands-on activities</strong><p>Workshops and heavy ceramic mugs give visitors a hands-on experience.</p></li>
+            <li><span>05 / GUSTATORY</span><strong>Hot food &amp; drinks</strong><p>Freshly prepared hot food completes the festive experience.</p></li>
+          </ol>
+          <p class="finance-note">
+            Our application keeps the five-sense structure but replaces the copied European imagery
+            with a Vintage Green Tram Stage, a Cantonese Lyric Music Light Tunnel and nostalgic local
+            elements — a familiar sense of home for the Hong Kong community.
+          </p>
+        </section>
+
+        <section class="case-section" id="sppa-initiatives" aria-labelledby="sppaInitiativeTitle">
+          <div class="case-section-head">
+            <p class="case-section-index">05 — Recommended initiative</p>
+            <h3 class="case-section-title" id="sppaInitiativeTitle">Recommended <em>initiatives</em></h3>
+            <p class="case-section-intro">
+              The proposal ends with two initiatives that turn the emotional narrative into tangible
+              actions — one about sustainable material, the other about community engagement.
+            </p>
+          </div>
+          <div class="sppa-initiatives">
+            <article>
+              <img src="assets/works/sppa/initiative-mug.webp" alt="Reusable ceramic mug at a Christmas market" loading="lazy" />
+              <span>01 / SUSTAINABLE MATERIAL</span>
+              <h4>The “Gather Around” Heritage Mug</h4>
+              <p>Following Basel’s limited-edition mug strategy, a reusable, heavy-textured ceramic cup with Hong Kong home-culture motifs replaces single-use paper cups. The heavy ceramic texture adds a sense of quality, while the reusable format supports Swire Properties’ SD 2030 circularity goals.</p>
+            </article>
+            <article>
+              <img src="assets/works/sppa/initiative-wishlog.webp" alt="Community members writing wishes together" loading="lazy" />
+              <span>02 / COMMUNITY ENGAGEMENT</span>
+              <h4>The Taikoo Wish Log &amp; “Wall of Home”</h4>
+              <p>Inspired by the Basel Wish Book, a giant interactive wish log sits in the central Living Room. Visitors buying hot drinks receive a wish card to write by the fireplace, creating a “Wall of Home” display that helps visitors connect with one another.</p>
+            </article>
+          </div>
+        </section>
+
+        <a class="case-cta" id="sppa-proposal" href="assets/works/sppa/sppa2026-proposal.pdf" target="_blank" rel="noopener" data-cursor="PDF">
+          View the full proposal <span>PDF · 6 MB ↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Case study: Best-in-Class Events Catalogue — Total Loyalty Company -->
+  <div class="case-modal case-modal--tlc" id="case-tlc" role="dialog" aria-modal="true" aria-labelledby="tlcTitle" hidden>
+    <div class="case-backdrop" data-close></div>
+    <div class="case-panel" role="document">
+      <header class="case-top tlc-top">
+        <a class="tlc-wordmark" href="#tlc-overview" data-cursor="TOP" aria-label="Back to overview">
+          <span class="tlc-wordmark-text">TLC <i>/</i> 2026 EDITION A</span>
+        </a>
+        <nav class="case-nav tlc-nav" aria-label="Case study sections">
+          <a href="#tlc-brief">Brief</a>
+          <a href="#tlc-architecture">Architecture</a>
+          <a href="#tlc-packaging">Packaging</a>
+          <a href="#tlc-system">System</a>
+          <a href="#tlc-execution">Delivery</a>
+        </nav>
+        <button class="case-close tlc-close" type="button" data-close aria-label="Close case study">Close <span>×</span></button>
+      </header>
+
+      <div class="case-body tlc-body">
+        <div class="case-hero tlc-hero" id="tlc-overview">
+          <img class="case-cover tlc-cover" src="assets/works/tlc/tlc-cover.webp" alt="Best-in-Class Events Catalogue cover for Total Loyalty Company" />
+          <div class="case-hero-copy">
+            <p class="case-kicker">CASE STUDY / HONG KONG / 2026</p>
+            <h2 class="display case-title tlc-title" id="tlcTitle">Best-in-Class<br /><em>Events<br />Catalogue</em></h2>
+            <p class="case-tagline">Best-in-Class Events Catalogue — Total Loyalty Company Limited</p>
+            <div class="tlc-hero-tags" aria-label="Project highlights">
+              <span>MODULAR CONTENT</span><span>EVENT CODING</span><span>CEO PITCH</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tlc-ticker" aria-hidden="true">
+          <span>HAPPY &amp; HEALTHY WORKPLACES</span><span>◆</span><span>YEAR-ROUND PROGRAMMES</span><span>◆</span><span>FULL-CYCLE DELIVERY</span><span>◆</span>
+          <span>HAPPY &amp; HEALTHY WORKPLACES</span><span>◆</span><span>YEAR-ROUND PROGRAMMES</span><span>◆</span><span>FULL-CYCLE DELIVERY</span><span>◆</span>
+        </div>
+
+        <div class="case-meta tlc-meta">
+          <div><span>Client</span><strong>Total Loyalty Company Limited, Hong Kong</strong></div>
+          <div><span>Role</span><strong>Team Lead · Consultancy Project · 2026</strong></div>
+          <div><span>Deliverable</span><strong>57-page client-facing catalogue</strong></div>
+        </div>
+
+        <div class="case-story tlc-story">
+          <h3>The brief</h3>
+          <p>
+            TLC had more than 15 years of experience and hundreds of successful events — but that
+            depth was difficult for clients to scan, compare and buy. The catalogue needed to turn a
+            fragmented inventory into a confident commercial story, without losing the human warmth
+            of the work itself.
+          </p>
+          <h3>The work</h3>
+          <p>
+            As team lead, I led the development of a client-facing catalogue that restructures hundreds
+            of event offerings into a modular content system. I authored core catalogue content and
+            designed the page structures, visual presentation and content hierarchy — including event
+            coding, popularity rankings and WOW Factor frameworks. Market research informed a
+            structured execution framework addressing TLC’s key business requirements, and the final
+            strategic and creative system was presented directly to TLC’s CEO as a pitch-ready
+            catalogue for client communication and sales use.
+          </p>
+        </div>
+
+        <section class="case-section" id="tlc-brief" aria-labelledby="tlcBriefTitle">
+          <div class="case-section-head">
+            <p class="case-section-index">01 — The brief &amp; market review</p>
+            <h3 class="case-section-title tlc-section-title" id="tlcBriefTitle">Brief &amp; <em>market review</em></h3>
+            <p class="case-section-intro">
+              We reviewed activity preferences, incentive research and competitor pricing to understand
+              what employees actually want, what HR teams value and where TLC’s end-to-end delivery
+              creates a defensible difference. The research set the rules for the catalogue: short,
+              high-participation formats; clear inclusions; and pricing logic that reads as
+              authoritative rather than improvised.
+            </p>
+          </div>
+          <div class="tlc-research-cards">
+            <article><span>01 / PREFERENCE</span><strong>Popular activity formats</strong><p>Treasure hunts, escape rooms, cooking and half-day activities consistently surfaced as the most requested formats.</p></article>
+            <article><span>02 / MOTIVATION</span><strong>Employee incentives</strong><p>Material rewards still lead, but simple and timely gestures — paid leave, thank-yous, public praise — carry real weight.</p></article>
+            <article><span>03 / BENCHMARK</span><strong>Competitor pricing</strong><p>Competitor pricing varies by model and inclusions. TLC’s answer: standardised scope, transparent variables and one clear system.</p></article>
+          </div>
+          <div class="tlc-spread-strip" aria-label="Catalogue spreads: contents and why TLC">
+            <figure><button type="button" data-lightbox data-src="assets/works/tlc/tlc-contents.webp" data-caption="Catalogue — table of contents" data-cursor="ZOOM"><img src="assets/works/tlc/tlc-contents.webp" alt="Catalogue table of contents spread" loading="lazy" /></button><figcaption>Contents</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/tlc/tlc-why-tlc.webp" data-caption="Catalogue — why choose TLC" data-cursor="ZOOM"><img src="assets/works/tlc/tlc-why-tlc.webp" alt="Catalogue page explaining why choose TLC" loading="lazy" /></button><figcaption>Why TLC</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="case-section" id="tlc-architecture" aria-labelledby="tlcArchitectureTitle">
+          <div class="case-section-head">
+            <p class="case-section-index">02 — Modular architecture</p>
+            <h3 class="case-section-title tlc-section-title" id="tlcArchitectureTitle">3-layer <em>modular architecture</em></h3>
+            <p class="case-section-intro">
+              The catalogue is built on a 3-layer architecture: memorable peak experiences, small
+              moments that keep energy alive, and smart upgrades that add value without complexity.
+              Each layer gives the sales team a repeatable building block and gives the client a
+              balanced year-round programme.
+            </p>
+          </div>
+          <div class="tlc-layers">
+            <article><span>01 / CORE</span><h4>Core Modules</h4><p>The heartbeat of the programme — high-impact experiences employees look forward to.</p></article>
+            <article><span>02 / ENGAGEMENT</span><h4>Engagement Modules</h4><p>Small, frequent moments of connection that keep motivation and belonging alive.</p></article>
+            <article><span>03 / ADD-ON</span><h4>Add-on Modules</h4><p>Meaningful development opportunities that flexibly upgrade the employee experience.</p></article>
+          </div>
+          <div class="tlc-spread-strip" aria-label="Catalogue spreads: architecture and modules">
+            <figure><button type="button" data-lightbox data-src="assets/works/tlc/tlc-architecture.webp" data-caption="Catalogue — 3-layer modular architecture" data-cursor="ZOOM"><img src="assets/works/tlc/tlc-architecture.webp" alt="Catalogue page presenting the modular architecture" loading="lazy" /></button><figcaption>Architecture</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/tlc/tlc-core-modules.webp" data-caption="Catalogue — Core Modules" data-cursor="ZOOM"><img src="assets/works/tlc/tlc-core-modules.webp" alt="Catalogue page listing core modules" loading="lazy" /></button><figcaption>Core Modules</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/tlc/tlc-engagement-modules.webp" data-caption="Catalogue — Engagement Modules" data-cursor="ZOOM"><img src="assets/works/tlc/tlc-engagement-modules.webp" alt="Catalogue page listing engagement modules" loading="lazy" /></button><figcaption>Engagement Modules</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/tlc/tlc-addon-modules.webp" data-caption="Catalogue — Add-on Modules" data-cursor="ZOOM"><img src="assets/works/tlc/tlc-addon-modules.webp" alt="Catalogue page listing add-on modules" loading="lazy" /></button><figcaption>Add-on Modules</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="case-section" id="tlc-packaging" aria-labelledby="tlcPackagingTitle">
+          <div class="case-section-head">
+            <p class="case-section-index">03 — Subscription recipes</p>
+            <h3 class="case-section-title tlc-section-title" id="tlcPackagingTitle">Subscription <em>recipes</em></h3>
+            <p class="case-section-intro">
+              To make the system usable in a sales conversation, the modules are pre-composed into
+              simple “golden ratio” subscription recipes. The team can start from a balanced
+              programme and adjust it to a client’s culture, calendar and budget — instead of
+              writing every proposal from zero.
+            </p>
+          </div>
+          <div class="tlc-formula-grid">
+            <article><span>RECIPE A</span><strong>1 + 3</strong><p>One anchor experience plus three engagement moments. A compact, confident starting point.</p></article>
+            <article><span>RECIPE B</span><strong>1 + 2 + 2</strong><p>Core, engagement and add-on modules combined into a fuller year-round rhythm.</p></article>
+            <article class="tlc-formula-note"><span>THE POINT</span><strong>Pre-designed formulae</strong><p>Pre-designed formulae make the catalogue fast to use while keeping the final programme bespoke.</p></article>
+          </div>
+          <div class="tlc-spread-strip" aria-label="Catalogue spreads: subscription recipes">
+            <figure><button type="button" data-lightbox data-src="assets/works/tlc/tlc-recipe.webp" data-caption="Catalogue — Easy Packaging, Subscription Recipe" data-cursor="ZOOM"><img src="assets/works/tlc/tlc-recipe.webp" alt="Catalogue section divider for subscription recipes" loading="lazy" /></button><figcaption>Recipe</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/tlc/tlc-recipe-01.webp" data-caption="Catalogue — recipe detail 01" data-cursor="ZOOM"><img src="assets/works/tlc/tlc-recipe-01.webp" alt="Catalogue spread with subscription recipe details" loading="lazy" /></button><figcaption>Recipe detail 01</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/tlc/tlc-recipe-02.webp" data-caption="Catalogue — recipe detail 02" data-cursor="ZOOM"><img src="assets/works/tlc/tlc-recipe-02.webp" alt="Second catalogue spread with subscription recipe details" loading="lazy" /></button><figcaption>Recipe detail 02</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="case-section" id="tlc-system" aria-labelledby="tlcSystemTitle">
+          <div class="case-section-head">
+            <p class="case-section-index">04 — Catalogue system</p>
+            <h3 class="case-section-title tlc-section-title" id="tlcSystemTitle">Event coding &amp; <em>catalogue system</em></h3>
+            <p class="case-section-intro">
+              Event coding, popularity rankings and WOW Factor frameworks turn a large inventory into
+              something that can be scanned, compared and sold. I designed the page structures that
+              hold codes, descriptions, inclusions, images and ranking signals in one consistent
+              rhythm — so the catalogue reads like a system, not a scrapbook.
+            </p>
+          </div>
+          <div class="tlc-code-card" aria-label="Example event code">
+            <div class="tlc-code" aria-hidden="true"><span>CM</span><b>-</b><span>WEL</span><b>-</b><span>01</span></div>
+            <div class="tlc-code-key">
+              <div><span>CM</span><p>Module abbreviation</p></div>
+              <div><span>WEL</span><p>Series category</p></div>
+              <div><span>01</span><p>Serial number</p></div>
+            </div>
+            <p class="tlc-code-note">One code lets sales configure proposals quickly, finance enter settlement data cleanly, and clients compare options without long descriptions.</p>
+          </div>
+          <div class="tlc-spread-strip" aria-label="Catalogue spreads: detailed inventory">
+            <figure><button type="button" data-lightbox data-src="assets/works/tlc/tlc-inventory.webp" data-caption="Catalogue — detailed inventory overview" data-cursor="ZOOM"><img src="assets/works/tlc/tlc-inventory.webp" alt="Catalogue detailed inventory overview spread" loading="lazy" /></button><figcaption>Inventory</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/tlc/tlc-inventory-core.webp" data-caption="Catalogue — core module inventory" data-cursor="ZOOM"><img src="assets/works/tlc/tlc-inventory-core.webp" alt="Catalogue page with core module inventory" loading="lazy" /></button><figcaption>Core inventory</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/tlc/tlc-inventory-engagement.webp" data-caption="Catalogue — engagement module inventory" data-cursor="ZOOM"><img src="assets/works/tlc/tlc-inventory-engagement.webp" alt="Catalogue page with engagement module inventory" loading="lazy" /></button><figcaption>Engagement inventory</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/tlc/tlc-inventory-addon.webp" data-caption="Catalogue — add-on module inventory" data-cursor="ZOOM"><img src="assets/works/tlc/tlc-inventory-addon.webp" alt="Catalogue page with add-on module inventory" loading="lazy" /></button><figcaption>Add-on inventory</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="case-section" id="tlc-execution" aria-labelledby="tlcExecutionTitle">
+          <div class="case-section-head">
+            <p class="case-section-index">05 — Event management framework</p>
+            <h3 class="case-section-title tlc-section-title" id="tlcExecutionTitle">Event management <em>framework</em></h3>
+            <p class="case-section-intro">
+              To answer TLC’s concern about clients going direct to third-party vendors, the catalogue
+              closes with a structured execution framework. It makes the invisible work visible:
+              goals, budget, timing, team, venue, run-sheet, registration, attendee experience and
+              ROI measurement.
+            </p>
+          </div>
+          <ol class="tlc-steps">
+            <li><span>01</span><strong>Set clear goals &amp; objectives</strong><p>Align with HR and leadership on measurable outcomes.</p></li>
+            <li><span>02</span><strong>Create a detailed budget</strong><p>Transparent, itemised and built on standardised packages.</p></li>
+            <li><span>03</span><strong>Strategise the date</strong><p>Fit the company calendar while maximising participation.</p></li>
+            <li><span>04</span><strong>Assemble the planning team</strong><p>Dedicated project managers and experienced on-site crew.</p></li>
+            <li><span>05</span><strong>Book the venue strategically</strong><p>In-office, hybrid or virtual, with setup and logistics handled.</p></li>
+            <li><span>06</span><strong>Create a master event plan</strong><p>Timelines, contingency plans and clear responsibilities.</p></li>
+            <li><span>07</span><strong>Implement event management software</strong><p>Registration, real-time monitoring and attendee tracking.</p></li>
+            <li><span>08</span><strong>Focus on the attendee experience</strong><p>Professional facilitation and dedicated on-site manpower.</p></li>
+            <li><span>09</span><strong>Measure ROI</strong><p>Post-event reports with satisfaction, participation and insights.</p></li>
+          </ol>
+          <div class="tlc-spread-strip" aria-label="Catalogue spreads: execution framework">
+            <figure><button type="button" data-lightbox data-src="assets/works/tlc/tlc-framework.webp" data-caption="Catalogue — Event Management Framework section" data-cursor="ZOOM"><img src="assets/works/tlc/tlc-framework.webp" alt="Catalogue section divider for event management framework" loading="lazy" /></button><figcaption>Framework</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/tlc/tlc-nine-step.webp" data-caption="Catalogue — TLC's proven 9-step framework" data-cursor="ZOOM"><img src="assets/works/tlc/tlc-nine-step.webp" alt="Catalogue page showing the nine-step execution framework" loading="lazy" /></button><figcaption>Nine steps</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/tlc/tlc-cycle-01.webp" data-caption="Catalogue — full management cycle, part one" data-cursor="ZOOM"><img src="assets/works/tlc/tlc-cycle-01.webp" alt="Catalogue page with first part of the event management cycle" loading="lazy" /></button><figcaption>Cycle 01</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/tlc/tlc-cycle-02.webp" data-caption="Catalogue — full management cycle, part two" data-cursor="ZOOM"><img src="assets/works/tlc/tlc-cycle-02.webp" alt="Catalogue page with second part of the event management cycle" loading="lazy" /></button><figcaption>Cycle 02</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/tlc/tlc-scope.webp" data-caption="Catalogue — what we do and what we don't" data-cursor="ZOOM"><img src="assets/works/tlc/tlc-scope.webp" alt="Catalogue page comparing services offered and not offered" loading="lazy" /></button><figcaption>Scope</figcaption></figure>
+            <figure><button type="button" data-lightbox data-src="assets/works/tlc/tlc-back-cover.webp" data-caption="Catalogue — back cover" data-cursor="ZOOM"><img src="assets/works/tlc/tlc-back-cover.webp" alt="Catalogue back cover" loading="lazy" /></button><figcaption>Back cover</figcaption></figure>
+          </div>
+        </section>
+
+        <a class="case-cta tlc-cta" id="tlc-catalogue" href="assets/works/tlc/tlc-best-in-class-catalogue.pdf" target="_blank" rel="noopener" data-cursor="PDF">
+          View the full catalogue <span>PDF · 49 MB ↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Image lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <div class="lightbox-backdrop" data-lb-close></div>
+    <div class="lightbox-inner">
+      <button class="lb-control lb-close" type="button" data-lb-close aria-label="Close image viewer">×</button>
+      <button class="lb-control lb-prev" type="button" data-lb-prev aria-label="Previous image">←</button>
+      <figure class="lb-figure">
+        <img id="lbImage" src="" alt="" />
+        <figcaption id="lbCaption"></figcaption>
+      </figure>
+      <button class="lb-control lb-next" type="button" data-lb-next aria-label="Next image">→</button>
+    </div>
+  </div>
+
+  <script src="script.js?v=13"></script>
+</body>
+</html>
