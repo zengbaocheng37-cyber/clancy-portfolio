@@ -59,6 +59,8 @@ Both source videos already contain the `Hello, I‘m Clancy.` artwork, with the 
 
 The yellow/white shift in `Clancy.` is animated inside the source footage, not a CSS effect.
 
+On desktop the hero fills the whole first screen: the video uses `object-fit: cover` with `object-position: center top` so the baked-in title at the top stays complete while the lower desk area is cropped. On narrow screens the video is shown complete at full width (`object-fit: contain`), with a matching warm background filling the space above and below so the title near the right edge is not cut.
+
 ## Interactions
 
 - Click / tap the character: cross-fade to the waving video, play once, hold on the "pointing down" frame.
