@@ -1,6 +1,6 @@
 /* ============================================================
    Clancy Portfolio — interactions
-   首屏视频交互 / 滚动揭示 / 磁吸 / 自定义光标
+   滚动揭示 / 磁吸 / 自定义光标
    ============================================================ */
 
 (function () {
@@ -9,105 +9,14 @@
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 
-  /* ---------------- 首屏视频交互 ---------------- */
-  const stage = document.getElementById("stage");
-  const stageWrap = document.getElementById("stageWrap");
-  const hitArea = document.getElementById("hitArea");
+  /* ---------------- 首屏滚动提示 ---------------- */
   const scrollCue = document.getElementById("scrollCue");
-  const defaultVideo = document.getElementById("videoDefault");
-  const waveVideo = document.getElementById("videoWave");
-
-  if (stage && hitArea && defaultVideo && waveVideo) {
-    // 两段素材带音轨，强制静音，避免任何声音输出
-    [defaultVideo, waveVideo].forEach(function (video) {
-      video.muted = true;
-      video.volume = 0;
-      video.defaultMuted = true;
-    });
-
-    let locked = false;
-    let resetTimer = null;
-    let pauseTimer = null;
-    let wavePreloaded = false;
-
-    function safePlay(video) {
-      const attempt = video.play();
-      if (attempt && typeof attempt.catch === "function") {
-        attempt.catch(function () {
-          // 自动播放被拦截时保留 poster，等待用户交互
-        });
-      }
-    }
-
-    function preloadWave() {
-      if (wavePreloaded) return;
-      wavePreloaded = true;
-      waveVideo.preload = "auto";
-      waveVideo.load();
-    }
-
-    function revertToDefault() {
-      clearTimeout(resetTimer);
-      clearTimeout(pauseTimer);
-      waveVideo.classList.remove("is-active");
-      defaultVideo.classList.add("is-active");
-      stage.classList.remove("is-waving");
-      defaultVideo.currentTime = 0;
-      safePlay(defaultVideo);
-      pauseTimer = setTimeout(function () {
-        if (!waveVideo.classList.contains("is-active")) {
-          waveVideo.pause();
-          waveVideo.currentTime = 0;
-        }
-      }, 360);
-      locked = false;
-    }
-
-    function playWave() {
-      if (locked) return;
-      locked = true;
-      clearTimeout(resetTimer);
-      preloadWave();
-
-      waveVideo.currentTime = 0;
-      safePlay(waveVideo);
-      waveVideo.classList.add("is-active");
-      defaultVideo.classList.remove("is-active");
-      stage.classList.add("is-waving");
-
-      pauseTimer = setTimeout(function () {
-        if (waveVideo.classList.contains("is-active")) defaultVideo.pause();
-      }, 360);
-    }
-
-    hitArea.addEventListener("pointerenter", preloadWave);
-    hitArea.addEventListener("click", function () {
-      playWave();
-    });
-
-    waveVideo.addEventListener("ended", function () {
-      if (scrollCue) scrollCue.classList.add("is-visible");
-      // 停留在「指向下方」的定格，随后淡回默认循环
-      resetTimer = setTimeout(revertToDefault, 2400);
-    });
-
-    if (scrollCue) {
-      scrollCue.addEventListener("click", function () {
-        const about = document.getElementById("about");
-        if (about) about.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth" });
-      });
-    }
-
-    // 首屏自动播放（静音）
-    safePlay(defaultVideo);
-
-    // 离开页面时暂停以省电
-    document.addEventListener("visibilitychange", function () {
-      if (document.hidden) {
-        defaultVideo.pause();
-        waveVideo.pause();
-      } else if (!waveVideo.classList.contains("is-active")) {
-        safePlay(defaultVideo);
+  if (scrollCue) {
+    scrollCue.addEventListener("click", function (event) {
+      const about = document.getElementById("about");
+      if (about) {
+        event.preventDefault();
+        about.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth" });
       }
     });
   }

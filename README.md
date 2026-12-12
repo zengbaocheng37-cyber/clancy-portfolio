@@ -1,6 +1,6 @@
 # Clancy Portfolio
 
-An all-English, warm-toned editorial portfolio. The hero is a clickable 4:3 video scene with an interactive character.
+An all-English, warm-toned editorial portfolio. The hero is a text-only cover on a bright yellow background.
 
 ## Run locally
 
@@ -20,12 +20,8 @@ Open `http://localhost:8765`.
 portfolio/
 ├── index.html      page structure and all copy (English)
 ├── styles.css      styling, responsive layout, case-study modal
-├── script.js       hero interaction, reveals, cursor, modal
+├── script.js       reveals, cursor, modal, scroll cue
 ├── assets/
-│   ├── videos/
-│   │   ├── hero-default.mp4
-│   │   └── hero-wave.mp4
-│   ├── img/hero-poster.jpg
 │   └── works/
 │       ├── logo-01..07.webp          seven logo applications
 │       ├── visual-01..13.webp        thirteen concept visuals
@@ -55,18 +51,14 @@ portfolio/
 
 ## Hero title
 
-Both source videos already contain the `Hello, I‘m Clancy.` artwork, with the character correctly overlapping the text. A second HTML title would cause double vision, so the visible title stays in the video and a visually hidden semantic `<h1>` is kept for accessibility and SEO. Both videos carry an audio track; the page forces mute.
+The hero is pure typography on the brand yellow (`#FEFC47`): a small kicker, the `Hello, I‘m Clancy.` headline split across two lines, a short introduction and a scroll cue. The headline is real HTML text (`<h1>`), so it stays sharp and selectable at any screen size and readable by search engines and screen readers. It scales fluidly between desktop and mobile; the subtitle wraps and the scroll cue stays anchored at the bottom.
 
-The yellow/white shift in `Clancy.` is animated inside the source footage, not a CSS effect.
-
-On desktop the hero fills the whole first screen: the video uses `object-fit: cover` with `object-position: center top` so the baked-in title at the top stays complete while the lower desk area is cropped. On narrow screens the video is shown complete at full width (`object-fit: contain`), with a matching warm background filling the space above and below so the title near the right edge is not cut.
+The unused source video files (`assets/videos/hero-default.mp4`, `hero-wave.mp4`) are no longer referenced by the page.
 
 ## Interactions
 
-- Click / tap the character: cross-fade to the waving video, play once, hold on the "pointing down" frame.
-- A "Scroll down" cue appears; clicking it scrolls to About.
-- After about 2.4 seconds the scene fades back to the default loop and can be replayed.
-- Keyboard: Tab to the character hotspot, then Enter / Space.
+- Click / tap the "Scroll down" cue: scrolls to About.
+- Keyboard: Tab to the scroll cue, then Enter / Space.
 - Work 01 opens the neXtour case-study overlay. Use the top navigation to jump between Overview, Logos, Visuals, Agenda, Floor plan and Financials. Close with the Close button, backdrop click, or Esc.
 - Work 02 opens the SPPA case-study overlay. Its navigation jumps between Overview, Concept, Facade, Venue, Benchmarks and Initiatives.
 - Work 03 opens the TLC case-study overlay. Its navigation jumps between Brief, Architecture, Packaging, System and Delivery. URLs such as `#case-tlc` and `#tlc-system` deep-link into the case.
@@ -148,4 +140,4 @@ In `#workList`, each `<a class="work-item">` is one slot. Duplicate an `<a>` blo
 
 ## Compatibility
 
-Modern Chrome / Edge / Safari / Firefox. Touch works on mobile; videos use `playsinline` to avoid iOS fullscreen. `prefers-reduced-motion: reduce` disables smooth scrolling, the custom cursor and decorative motion while keeping essential interactions.
+Modern Chrome / Edge / Safari / Firefox. Touch works on mobile. `prefers-reduced-motion: reduce` disables smooth scrolling, the custom cursor and decorative motion while keeping essential interactions.

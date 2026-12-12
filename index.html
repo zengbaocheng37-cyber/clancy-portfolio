@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800;1,900&family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@1,700;1,900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20" />
+  <link rel="stylesheet" href="styles.css?v=22" />
 </head>
 <body>
   <!-- Custom cursor -->
@@ -29,52 +29,27 @@
   <main>
     <!-- Hero -->
     <section class="hero" id="top">
-      <h1 class="sr-only">Hello, I‘m Clancy.</h1>
-
-      <div class="hero-stage-wrap" id="stageWrap">
-        <div class="stage" id="stage">
-          <video
-            id="videoDefault"
-            class="stage-video is-active"
-            src="assets/videos/hero-default.mp4"
-            poster="assets/img/hero-poster.jpg"
-            muted
-            playsinline
-            autoplay
-            loop
-            preload="auto"
-            aria-hidden="true"
-          ></video>
-          <video
-            id="videoWave"
-            class="stage-video"
-            src="assets/videos/hero-wave.mp4"
-            poster="assets/img/hero-poster.jpg"
-            muted
-            playsinline
-            preload="metadata"
-            aria-hidden="true"
-          ></video>
-          <button
-            class="hit-area"
-            id="hitArea"
-            type="button"
-            aria-label="Click the character to say hello"
-            data-cursor="HI"
-          ></button>
-          <span class="hover-hint" aria-hidden="true">Say hello <span>↗</span></span>
-        </div>
-
-        <div class="scroll-cue" id="scrollCue" aria-hidden="true">
-          <span class="cue-line"></span>
-          <span class="cue-text">Scroll down</span>
-          <span class="cue-arrow">↓</span>
-        </div>
+      <div class="hero-copy">
+        <p class="hero-kicker">— EVENT PLANNING &amp; TOURISM</p>
+        <h1 class="hero-display">
+          <span class="hero-line">Hello, I‘m</span>
+          <span class="hero-line hero-line--name">Clancy<span class="hero-dot">.</span></span>
+        </h1>
+        <p class="hero-sub">
+          An event planning &amp; tourism graduate who loves turning ideas into
+          experiences people remember.
+        </p>
       </div>
 
+      <a class="scroll-cue is-visible" id="scrollCue" href="#about" aria-label="Scroll down to about section" data-cursor="DOWN">
+        <span class="cue-line"></span>
+        <span class="cue-text">Scroll down</span>
+        <span class="cue-arrow">↓</span>
+      </a>
+
       <div class="hero-meta" aria-hidden="true">
-        <span>— EVENT PLANNING &amp; TOURISM</span>
-        <span class="hero-meta-hint">CLICK THE GUY TO SAY HI</span>
+        <span>— HELLO, I‘M CLANCY</span>
+        <span>BASED IN MACAO · HONG KONG · MAINLAND CHINA</span>
       </div>
     </section>
 
@@ -938,6 +913,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=13"></script>
+  <script src="script.js?v=14"></script>
 </body>
 </html>
